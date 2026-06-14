@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cartas de Geografia</title>
+    <meta charset="UTF-8">
+</head>
+<body style="font-family: Arial; text-align:center; padding:50px;">
+
+<h1>🌎 Cartas de Geografia</h1>
+
+<button onclick="sortearCarta()">
+    Sortear Carta
+</button>
+
+<p id="pergunta"></p>
+
+<script>
+const perguntas = [
+    "O que é globalização?",
+    "Qual é o maior bioma brasileiro?",
+    "Qual a diferença entre clima e tempo?",
+    "O que é urbanização?"
+];
+
+function sortearCarta() {
+    const numero = Math.floor(Math.random() * perguntas.length);
+    document.getElementById("pergunta").innerText = perguntas[numero];
+}
+</script>
+
+</body>
+</html>
